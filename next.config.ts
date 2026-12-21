@@ -19,6 +19,9 @@ if (process.env.S3_PUBLIC_URL) {
 }
 
 const nextConfig: NextConfig = {
+  // Produce a self-contained server bundle (.next/standalone) so the app can be
+  // copied to a small VPS and run with `node server.js`, no npm install on the box.
+  output: 'standalone',
   reactCompiler: true,
   images: {
     remotePatterns,

@@ -97,14 +97,14 @@ export interface AboutContent {
 
 export const defaultSiteSettings: SiteSettings = {
   shopName: 'Kho sàn gỗ Miền Bắc',
-  phones: ['0363974768', '0377602023'],
+  phones: ['0377602023', '0328068883'],
   email: 'Sangomienbac86@gmail.com',
   address: '26a, ngõ 31 Cầu Diễn, Xuân Phương, Hà Nội',
   workingHours: 'Thứ 2 - Chủ nhật: 8:00 - 18:00',
   slogan: 'Tư vấn miễn phí - Thi công chuyên nghiệp',
   tagline: 'Chất lượng - Uy tín - Giá tốt',
   facebookUrl: 'https://www.facebook.com/Khosangomienbac',
-  zaloUrl: 'https://zalo.me/0363974768',
+  zaloUrl: 'https://zalo.me/0377602023',
   tiktokUrl: '',
 };
 

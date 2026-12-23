@@ -20,8 +20,8 @@ const pill: React.CSSProperties = {
 };
 
 const ZALO_NUMBERS = [
-  { phone: '0363974768', label: '0363.974.768' },
   { phone: '0377602023', label: '0377.602.023' },
+  { phone: '0328068883', label: '0328.068.883' },
 ];
 
 /**
@@ -134,11 +134,11 @@ export default function MessengerButtons() {
         >
           💬 Messenger
         </a>
-        <a href="tel:0363974768" style={{ ...pill, backgroundColor: '#FF6600' }}>
-          ☎️ 0363.974.768
-        </a>
         <a href="tel:0377602023" style={{ ...pill, backgroundColor: '#FF6600' }}>
           ☎️ 0377.602.023
+        </a>
+        <a href="tel:0328068883" style={{ ...pill, backgroundColor: '#FF6600' }}>
+          ☎️ 0328.068.883
         </a>
       </div>
 

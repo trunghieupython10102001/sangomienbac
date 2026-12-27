@@ -48,7 +48,9 @@ export async function GET(
   try {
     const publicDir = path.join(process.cwd(), 'public', 'products', folderName);
     const files = fs.readdirSync(publicDir);
-    const imageFiles = files.filter((file) => /\.(jpg|jpeg|png|webp|gif)$/i.test(file));
+    const imageFiles = files
+      .filter((file) => /\.(jpg|jpeg|png|webp|gif)$/i.test(file))
+      .sort((a, b) => a.localeCompare(b, undefined, { numeric: true }));
     return NextResponse.json({
       images: imageFiles.map((file) => ({
         url: `/products/${folderName}/${file}`,

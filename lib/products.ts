@@ -223,26 +223,30 @@ export const categories: Category[] = [
     id: '7',
     name: 'Sàn Gỗ Cốt Nâu Việt Nam',
     slug: 'san-go-cot-nau',
-    description: 'Xuất xứ Việt Nam • Kích thước: 1220×146×12mm • Chống ẩm, chống mối mọt • Hèm khóa • Tiêu chuẩn AC4 chống trầy xước • Vân gỗ tự nhiên • Bảo hành 10 năm',
-    shortDescription: 'Sàn gỗ cốt nâu giá tốt, chất lượng ổn định',
-    image: '/products/Sàn gỗ cốt nâu/O13.jpg',
+    description: 'Thương hiệu Metronas – Tiêu chuẩn Malaysia • Kích thước: 1217×130×8mm (MT80) / 1217×130×12mm (MT12) • Đóng gói: 8mm 18 tấm/hộp = 2,84778m², 12mm 12 tấm/hộp = 1,89852m² • Chống nước AQUA, chống mối mọt • Bề mặt AC MAX chống trầy xước • Tiêu chuẩn E-min an toàn sức khỏe • Bảo hành 25 năm',
+    shortDescription: 'Sàn gỗ Metronas tiêu chuẩn Malaysia, có 2 độ dày 8mm và 12mm',
+    image: '/products/Sàn gỗ cốt nâu/MT80-1 - MT12-1.jpg',
     originalPrice: '299.000đ/m²',
     discountedPrice: '280.000đ/m²',
-    colorCount: 14,
+    colorCount: 10,
     colors: [
-      '/products/Sàn gỗ cốt nâu/1235.jpg',
-      '/products/Sàn gỗ cốt nâu/1250.jpg',
-      '/products/Sàn gỗ cốt nâu/1260.jpg',
-      '/products/Sàn gỗ cốt nâu/1261.jpg'
+      '/products/Sàn gỗ cốt nâu/MT80-1 - MT12-1.jpg',
+      '/products/Sàn gỗ cốt nâu/MT80-2 - MT12-2.jpg',
+      '/products/Sàn gỗ cốt nâu/MT80-3 - MT12-3.jpg',
+      '/products/Sàn gỗ cốt nâu/MT80-4 - MT12-4.jpg'
     ],
     specifications: {
-      origin: 'Việt Nam',
-      size: '1220 × 146 × 12mm',
-      thickness: '12mm',
-      durability: 'Chống ẩm, chống mối mọt',
+      origin: 'Metronas – Tiêu chuẩn Malaysia',
+      size: '1217 × 130 × 8mm (MT80) / 1217 × 130 × 12mm (MT12)',
+      thickness: '8mm / 12mm',
+      waterproof: 'Chống nước AQUA, chống mối mọt',
       installation: 'Hèm khóa',
-      surface: ['Tiêu chuẩn AC4 chống trầy xước, chống mài mòn cao', 'Vân gỗ tự nhiên'],
-      warranty: '10 năm về cong vênh, mối mọt'
+      surface: [
+        'Bề mặt AC MAX chống trầy xước, chống mài mòn cao',
+        'Tiêu chuẩn E-min an toàn sức khỏe',
+        'Đóng gói: 8mm 18 tấm/hộp = 2,84778m² • 12mm 12 tấm/hộp = 1,89852m²'
+      ],
+      warranty: '25 năm'
     }
   },
   {
